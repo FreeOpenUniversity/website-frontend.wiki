@@ -1,0 +1,42 @@
+# Github Flow
+
+- from the command line, 
+- `git clone https://github.com/FreeOpenUniversity/website-frontend.git && cd website-frontend`
+- `git pull`
+- `git checkout develop`
+
+You're home! this is where we merge new feature branches and make small commits (i.e. to update the readme). We **Don't develop on main or master**!!.
+
+# Features
+
+## Creating a Feature
+
+If you've thought of something you think we should build, or you've discovered a bug, you should make an issue for it in the [Github project board](https://github.com/orgs/FreeOpenUniversity/projects/1). The left-most column is the backlog. Add your issue there.
+
+## Building a Feature
+
+Figure out a task you'd like to work on here: [kanban](https://github.com/orgs/FreeOpenUniversity/projects/1). If it's a note, convert it to an issue, and then assign it to yourself.
+
+From the command-line, create a branch like so:
+
+`git checkout -b issue_name`
+
+Lovely. Go forth and fix that bug, build that feature! When you're all done, commit your work: 
+
+- `git commit -m "I fixed all the things"`
+
+and push the results.
+
+- `git push issue_name`
+
+
+Did it complain that upstream doesn't exist? That's normal. It'll give you a different command to run so that you can **make** it exist. Something like:
+
+`git push --set-upstream origin issue_name`
+
+Run that. It should then ask if you'd like to create a pull request. Heck yeah you want to make a pull request! That way, we'll all get a chance to review each other's code and push the project forward. Go to the link in the terminal's output. From there, things should be straightforward.
+
+
+
+
+
