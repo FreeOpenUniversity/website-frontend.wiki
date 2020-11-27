@@ -8,6 +8,11 @@
 You're home! this is where we merge new feature branches and make small commits (i.e. to update the readme). We **Don't develop on main or master**!!.
 
 # Features
+If you're looking to help, these links might help:
+
+- [Github project board](https://github.com/orgs/FreeOpenUniversity/projects/1)
+- [pull requests](https://guides.github.com/activities/hello-world/#pr)
+
 
 ## Creating a Feature
 
