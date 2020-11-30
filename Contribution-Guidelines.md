@@ -1,5 +1,7 @@
 # Github Flow
 
+a very high level can be read [here](https://guides.github.com/introduction/flow/).
+
 - from the command line, 
 - `git clone https://github.com/FreeOpenUniversity/website-frontend.git && cd website-frontend`
 - `git pull`
@@ -42,6 +44,10 @@ Did it complain that upstream doesn't exist? That's normal. It'll give you a dif
 Run that. It should then ask if you'd like to create a pull request. Heck yeah you want to make a pull request! That way, we'll all get a chance to review each other's code and push the project forward. Go to the link in the terminal's output. From there, things should be straightforward.
 
 
+# Code Review
 
+We're here to learn from each other. That happens when others review our work, the more the better. Along with our own improvement, this keeps the codebase looking good, and allows us to nab bugs before they arise. At least 1 reviewer should check your stuff before its merged, but try to get 2 or 3 to look over it. If no one has reviewed your work, reach out to a teammate directly. 
+
+Submit your review notes to the original poster. 
 
 
