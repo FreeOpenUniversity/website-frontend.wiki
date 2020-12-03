@@ -1,6 +1,6 @@
 # Github Flow
 
-a very high level can be read [here](https://guides.github.com/introduction/flow/).
+a very high level can be found [here](https://guides.github.com/introduction/flow/).
 
 - from the command line, 
 - `git clone https://github.com/FreeOpenUniversity/website-frontend.git && cd website-frontend`
@@ -9,12 +9,11 @@ a very high level can be read [here](https://guides.github.com/introduction/flow
 
 You're home! this is where we merge new feature branches and make small commits (i.e. to update the readme). We **Don't develop on main or master**!!.
 
-# Features
+# Adding Stuff
 If you're looking to help, these links might help:
 
 - [Github project board](https://github.com/orgs/FreeOpenUniversity/projects/1)
 - [pull requests](https://guides.github.com/activities/hello-world/#pr)
-
 
 ## Creating a Feature
 
