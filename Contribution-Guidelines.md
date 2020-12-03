@@ -1,3 +1,5 @@
+Start by getti
+
 # Github Flow
 
 a very high level can be found [here](https://guides.github.com/introduction/flow/).
@@ -21,15 +23,21 @@ If you've thought of something you think we should build, or you've discovered a
 
 ## Building a Feature
 
-Figure out a task you'd like to work on here: [kanban](https://github.com/orgs/FreeOpenUniversity/projects/1). If it's a note, convert it to an issue, and then assign it to yourself.
+Figure out a task you'd like to work on here: [kanban](https://github.com/orgs/FreeOpenUniversity/projects/1).
 
-From the command-line, create a branch like so:
+To assign yourself to a task, you need to change the task from a card to an issue, then click on the task. It should show up on the right. Click on assign in that right hand menu and select yourself.
+
+Next, create an issue branch from the command-line.
+
+create a branch like so:
 
 `git checkout -b issue_name`
 
+A convention is to include the issue number in the branch name, so ``git checkout -b i172_issueName``
+
 Lovely. Go forth and fix that bug, build that feature! When you're all done, commit your work: 
 
-- `git commit -m "I fixed all the things"`
+- `git commit -am "I fixed all the things"`
 
 and push the results.
 
@@ -45,7 +53,7 @@ Run that. It should then ask if you'd like to create a pull request. Heck yeah y
 
 # Code Review
 
-We're here to learn from each other. That happens when others review our work, the more the better. Along with our own improvement, this keeps the codebase looking good, and allows us to nab bugs before they arise. At least 1 reviewer should check your stuff before its merged, but try to get 2 or 3 to look over it. If no one has reviewed your work, reach out to a teammate directly. 
+We're here to learn from each other. That happens when others review our work, the more the better. Along with our own improvement, the codebase stays looking good, and allows us to nab bugs before they arise. At least 1 reviewer should check your stuff before its merged, but try to get 2 or 3 to look over it. If no one has reviewed your work, reach out to a teammate directly over Discord. 
 
 Submit your review notes to the original poster. 
 
